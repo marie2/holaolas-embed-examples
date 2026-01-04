@@ -1,0 +1,75 @@
+<!-- Demonstrates responsive iframes for each ¡HolaOlas! experience type using production URLs. -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>¡HolaOlas! Booking Form Embeds</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      margin: 0;
+      padding: 24px;
+      background: #f6f7fb;
+      color: #111827;
+    }
+    h1, h2 {
+      margin: 0 0 12px;
+    }
+    .embed {
+      margin: 0 0 32px;
+      background: #fff;
+      border: 1px solid #e5e7eb;
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08);
+    }
+    iframe {
+      width: 100%;
+      min-height: 1100px;
+      border: 0;
+      border-radius: 8px;
+      background: #fff;
+    }
+    .note {
+      margin: 8px 0 0;
+      color: #4b5563;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <h1>¡HolaOlas! Booking Form Embeds</h1>
+  <p>Each iframe below uses a production URL. Adjust heights as needed; keep width at 100% for responsiveness.</p>
+
+  <section class="embed">
+    <h2>Provider page (all experiences)</h2>
+    <iframe src="https://holaolas.app/en/p/adorablesailing" loading="lazy"></iframe>
+    <p class="note">Use this when you want visitors to browse all Adorable Sailing experiences inside your site.</p>
+  </section>
+
+  <section class="embed">
+    <h2>Shared experience</h2>
+    <iframe src="https://holaolas.app/en/p/adorablesailing/e/el-colectivo-excursion-compartida-en-velero-por-la-laguna-de-bacalar-bacalar" loading="lazy"></iframe>
+    <p class="note">Direct booking for the shared outing; ideal for editorial or campaign pages.</p>
+  </section>
+
+  <section class="embed">
+    <h2>Private experience</h2>
+    <iframe src="https://holaolas.app/en/p/adorablesailing/e/the-adventurers-5-hour-private-sailing-excursion-on-the-lagoon-bacalar" loading="lazy"></iframe>
+    <p class="note">Keeps the private charter flow contained inside a responsive frame.</p>
+  </section>
+
+  <section class="embed">
+    <h2>Hotel-branded experience</h2>
+    <iframe src="https://holaolas.app/en/p/adorable-sailing/e/casa-bonita-bacalar" loading="lazy"></iframe>
+    <p class="note">Hotel demo page embedded for partners that want a branded in-page booking form.</p>
+  </section>
+
+  <section class="embed">
+    <h2>Windsurf lesson (activity)</h2>
+    <iframe src="https://holaolas.app/en/p/navegua-bacalar/e/1-windsurfing-course-bacalar" loading="lazy"></iframe>
+    <p class="note">Great for activity landing pages; keep enough height for the checkout steps.</p>
+  </section>
+</body>
+</html>

@@ -1,0 +1,32 @@
+{
+  "provider": {
+    "slug": "adorablesailing",
+    "public_url": "https://holaolas.app/en/p/adorablesailing"
+  },
+  "experiences": [
+    {
+      "label": "Hotel demo",
+      "public_url": "https://holaolas.app/en/p/adorable-sailing/e/casa-bonita-bacalar",
+      "experience_id": "533cf2b2-1b02-4a49-803c-9e7fe56997b6",
+      "dashboard_url": "https://holaolas.app/en/dashboard/experiences/533cf2b2-1b02-4a49-803c-9e7fe56997b6/code"
+    },
+    {
+      "label": "Shared experience",
+      "public_url": "https://holaolas.app/en/p/adorablesailing/e/el-colectivo-excursion-compartida-en-velero-por-la-laguna-de-bacalar-bacalar",
+      "experience_id": "d8bfd3eb-5de8-4292-b05b-72cb9371d8e9",
+      "dashboard_url": "https://holaolas.app/en/dashboard/experiences/d8bfd3eb-5de8-4292-b05b-72cb9371d8e9/code"
+    },
+    {
+      "label": "Private experience",
+      "public_url": "https://holaolas.app/en/p/adorablesailing/e/the-adventurers-5-hour-private-sailing-excursion-on-the-lagoon-bacalar",
+      "experience_id": "98e13319-8836-4793-bcb2-57a60146ba6c",
+      "dashboard_url": "https://holaolas.app/en/dashboard/experiences/98e13319-8836-4793-bcb2-57a60146ba6c/code"
+    },
+    {
+      "label": "Windsurf lesson",
+      "public_url": "https://holaolas.app/en/p/navegua-bacalar/e/1-windsurfing-course-bacalar",
+      "experience_id": "5332813a-4967-4f89-9c77-3d4fa6066c04",
+      "dashboard_url": "https://holaolas.app/en/dashboard/experiences/5332813a-4967-4f89-9c77-3d4fa6066c04/code"
+    }
+  ]
+}

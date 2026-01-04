@@ -1,0 +1,65 @@
+<!-- Minimal iframe embed of the Adorable Sailing provider page with adjustable height. -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>¡HolaOlas! Provider iframe</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      margin: 0;
+      padding: 16px;
+      background: #0f172a;
+      color: #e2e8f0;
+    }
+    .frame-shell {
+      background: #0b1224;
+      border: 1px solid #1f2937;
+      border-radius: 10px;
+      padding: 12px;
+    }
+    iframe {
+      width: 100%;
+      border: 0;
+      border-radius: 8px;
+      background: #fff;
+    }
+    label {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin: 0 0 12px;
+      color: #cbd5e1;
+      font-size: 14px;
+    }
+    input[type="range"] {
+      width: 220px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Embed the Adorable Sailing provider page</h1>
+  <p>Use the slider to preview a safe height for the booking flow. Keep width at 100% for responsiveness.</p>
+
+  <label>
+    Height (<span id="height-value">1100</span> px)
+    <input id="height-control" type="range" min="900" max="1500" step="50" value="1100" />
+  </label>
+
+  <div class="frame-shell">
+    <iframe id="provider-frame" src="https://holaolas.app/en/p/adorablesailing" loading="lazy" height="1100"></iframe>
+  </div>
+
+  <script>
+    const slider = document.getElementById("height-control");
+    const value = document.getElementById("height-value");
+    const frame = document.getElementById("provider-frame");
+
+    slider.addEventListener("input", () => {
+      value.textContent = slider.value;
+      frame.height = slider.value;
+    });
+  </script>
+</body>
+</html>
